@@ -1,0 +1,30 @@
+{
+  "name": "graph-editor",
+  "version": "0.1.0",
+  "description": "A modern semantic graph editor built with Electron",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron . --dev"
+  },
+  "build": {
+    "appId": "com.agni.semgers",
+    "win": {
+      "icon": "assets/icon.ico"
+    }
+  },
+  "keywords": [
+    "graph",
+    "editor",
+    "semantic",
+    "visualization"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^28.3.3"
+  },
+  "dependencies": {
+    "animejs": "^4.3.6"
+  }
+}

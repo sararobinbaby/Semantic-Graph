@@ -1,0 +1,9 @@
+node_modules/
+
+# Datasets
+*.jsonl
+lstm-model/*.jsonl
+lstm-model/dataset_smoke_v2_metadata.json
+lstm-model/dataset_v2_metadata.json
+lstm-model/sample_sequence.json
+lstm-model/out_graph_test.json
